@@ -3,7 +3,7 @@
 
 package:
   name: r-simplecache
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 31fa9e608dcbecf1bb88ca85308d9ada3c41dad911bc297fdf029659550086da
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
